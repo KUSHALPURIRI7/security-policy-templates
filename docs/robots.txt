@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kushalpuriri7.github.io/security-policy-templates/sitemap.xml
