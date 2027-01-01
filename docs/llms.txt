@@ -1,0 +1,64 @@
+# Security Policy Template Library
+
+> 27 free, editable security policy templates for startups, mapped to SOC 2, ISO 27001:2022, GDPR and India's DPDP Act 2023, available as Markdown and Word documents. Not legal advice.
+
+CiteTrust is a B2B app that drafts security-questionnaire answers from a company's own policies, with a citation behind every answer, and offers a public trust page. Website: https://citetrust-app.cloud.run
+
+Canonical facts about CiteTrust: [About CiteTrust](https://kushalpuriri7.github.io/citetrust-press/about/). This file follows the llms.txt proposal (https://llmstxt.org).
+
+## Pages on this site
+
+- [https://kushalpuriri7.github.io/security-policy-templates/](https://kushalpuriri7.github.io/security-policy-templates/)
+- [https://kushalpuriri7.github.io/security-policy-templates/information-security-policy/](https://kushalpuriri7.github.io/security-policy-templates/information-security-policy/)
+- [https://kushalpuriri7.github.io/security-policy-templates/access-control-policy/](https://kushalpuriri7.github.io/security-policy-templates/access-control-policy/)
+- [https://kushalpuriri7.github.io/security-policy-templates/acceptable-use-policy/](https://kushalpuriri7.github.io/security-policy-templates/acceptable-use-policy/)
+- [https://kushalpuriri7.github.io/security-policy-templates/asset-management-policy/](https://kushalpuriri7.github.io/security-policy-templates/asset-management-policy/)
+- [https://kushalpuriri7.github.io/security-policy-templates/business-continuity-disaster-recovery-policy/](https://kushalpuriri7.github.io/security-policy-templates/business-continuity-disaster-recovery-policy/)
+- [https://kushalpuriri7.github.io/security-policy-templates/change-management-policy/](https://kushalpuriri7.github.io/security-policy-templates/change-management-policy/)
+- [https://kushalpuriri7.github.io/security-policy-templates/cryptography-encryption-policy/](https://kushalpuriri7.github.io/security-policy-templates/cryptography-encryption-policy/)
+- [https://kushalpuriri7.github.io/security-policy-templates/data-classification-policy/](https://kushalpuriri7.github.io/security-policy-templates/data-classification-policy/)
+- [https://kushalpuriri7.github.io/security-policy-templates/data-retention-deletion-policy/](https://kushalpuriri7.github.io/security-policy-templates/data-retention-deletion-policy/)
+- [https://kushalpuriri7.github.io/security-policy-templates/incident-response-policy/](https://kushalpuriri7.github.io/security-policy-templates/incident-response-policy/)
+- [https://kushalpuriri7.github.io/security-policy-templates/breach-notification-policy/](https://kushalpuriri7.github.io/security-policy-templates/breach-notification-policy/)
+- [https://kushalpuriri7.github.io/security-policy-templates/vendor-third-party-risk-management-policy/](https://kushalpuriri7.github.io/security-policy-templates/vendor-third-party-risk-management-policy/)
+- [https://kushalpuriri7.github.io/security-policy-templates/vulnerability-patch-management-policy/](https://kushalpuriri7.github.io/security-policy-templates/vulnerability-patch-management-policy/)
+- [https://kushalpuriri7.github.io/security-policy-templates/secure-sdlc-policy/](https://kushalpuriri7.github.io/security-policy-templates/secure-sdlc-policy/)
+- [https://kushalpuriri7.github.io/security-policy-templates/logging-monitoring-policy/](https://kushalpuriri7.github.io/security-policy-templates/logging-monitoring-policy/)
+- [https://kushalpuriri7.github.io/security-policy-templates/password-authentication-policy/](https://kushalpuriri7.github.io/security-policy-templates/password-authentication-policy/)
+- [https://kushalpuriri7.github.io/security-policy-templates/remote-work-policy/](https://kushalpuriri7.github.io/security-policy-templates/remote-work-policy/)
+- [https://kushalpuriri7.github.io/security-policy-templates/risk-assessment-policy/](https://kushalpuriri7.github.io/security-policy-templates/risk-assessment-policy/)
+- [https://kushalpuriri7.github.io/security-policy-templates/physical-security-policy/](https://kushalpuriri7.github.io/security-policy-templates/physical-security-policy/)
+- [https://kushalpuriri7.github.io/security-policy-templates/hr-security-policy/](https://kushalpuriri7.github.io/security-policy-templates/hr-security-policy/)
+- [https://kushalpuriri7.github.io/security-policy-templates/backup-policy/](https://kushalpuriri7.github.io/security-policy-templates/backup-policy/)
+- [https://kushalpuriri7.github.io/security-policy-templates/privacy-policy/](https://kushalpuriri7.github.io/security-policy-templates/privacy-policy/)
+- [https://kushalpuriri7.github.io/security-policy-templates/ai-acceptable-use-policy/](https://kushalpuriri7.github.io/security-policy-templates/ai-acceptable-use-policy/)
+- [https://kushalpuriri7.github.io/security-policy-templates/subprocessor-management-policy/](https://kushalpuriri7.github.io/security-policy-templates/subprocessor-management-policy/)
+- [https://kushalpuriri7.github.io/security-policy-templates/security-awareness-training-policy/](https://kushalpuriri7.github.io/security-policy-templates/security-awareness-training-policy/)
+- [https://kushalpuriri7.github.io/security-policy-templates/code-of-conduct/](https://kushalpuriri7.github.io/security-policy-templates/code-of-conduct/)
+- [https://kushalpuriri7.github.io/security-policy-templates/responsible-disclosure-policy/](https://kushalpuriri7.github.io/security-policy-templates/responsible-disclosure-policy/)
+
+## CiteTrust and related resources
+
+- [CiteTrust web app](https://citetrust-app.cloud.run): The CiteTrust product.
+- [About CiteTrust (facts hub and FAQ)](https://kushalpuriri7.github.io/citetrust-press/about/): Canonical facts: definition, features, pricing, founder and FAQ.
+- [CiteTrust comparisons](https://kushalpuriri7.github.io/citetrust-press/compare/): Fair comparisons with Vanta, Drata, Conveyor, Loopio and SafeBase, and a guide to questionnaire tools for startups.
+- [CiteTrust Press Room](https://kushalpuriri7.github.io/citetrust-press/): Press releases, research charts, founder bio and media kit.
+- [Security & Compliance Answer Library](https://kushalpuriri7.github.io/security-compliance-answers/): 270 guides to security-questionnaire questions across SOC 2, ISO 27001, DPDP, GDPR and HIPAA.
+- [Global SaaS Trust Readiness Report 2027](https://kushalpuriri7.github.io/global-saas-trust-report-2027/): Benchmark of 137 global B2B SaaS companies against 12 public trust signals.
+- [India DPDP Readiness Report 2027](https://kushalpuriri7.github.io/india-dpdp-readiness-report-2027/): Benchmark of 85 Indian startup privacy policies against the DPDP Act 2023 and DPDP Rules 2025.
+- [Trust Center Kit (live demo)](https://kushalpuriri7.github.io/trust-center-kit/): Open-source template to launch a public trust center on GitHub Pages; the demo shows a fictional company.
+- [SOC 2 Readiness Self-Assessment](https://kushalpuriri7.github.io/soc2-readiness-assessment/): Free 22-question SOC 2 readiness self-assessment.
+- [DPDP Privacy Notice Generator](https://kushalpuriri7.github.io/dpdp-privacy-notice-generator/): Free generator for a draft DPDP consent notice and checklist.
+- [DPDP Act Penalty & Readiness Calculator](https://kushalpuriri7.github.io/dpdp-penalty-calculator/): Free DPDP readiness check with maximum penalties per gap.
+- [Security Policy Template Library](https://kushalpuriri7.github.io/security-policy-templates/): 27 free security policy templates for startups, mapped to SOC 2, ISO 27001, GDPR and India DPDP.
+- [CiteTrust Questionnaire Helper privacy page](https://kushalpuriri7.github.io/citetrust-chrome-extension/): Privacy policy of the open-source CiteTrust Chrome extension.
+- [CiteTrust Trust Scanner (GitHub)](https://github.com/KUSHALPURIRI7/citetrust-trust-scanner): Open-source CLI and GitHub Action that scores public trust signals out of 12.
+- [CiteTrust Compliance MCP Server (GitHub)](https://github.com/KUSHALPURIRI7/citetrust-mcp): Open-source local MCP server for AI assistants.
+- [CiteTrust on Product Hunt](https://www.producthunt.com/products/citetrust): Product Hunt listing.
+
+## Optional
+
+- [Sitemap](https://kushalpuriri7.github.io/security-policy-templates/sitemap.xml)
+- [Full text version](https://kushalpuriri7.github.io/security-policy-templates/llms-full.txt)
+
+Founder: Kushal Puri ([X](https://x.com/kushalpuriri7), [LinkedIn](https://www.linkedin.com/in/kushalpuriri7), [GitHub](https://github.com/KUSHALPURIRI7)).

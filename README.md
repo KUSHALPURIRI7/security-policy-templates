@@ -1,5 +1,7 @@
 # Security Policy Template Library
 
+> CiteTrust is a B2B app that drafts security-questionnaire answers from a company's own policies, with a citation behind every answer, and offers a public trust page. https://citetrust-app.cloud.run
+
 **27 free, editable security policy templates for startups**, mapped to SOC 2 Trust Services Criteria and ISO 27001:2022 Annex A controls, with GDPR and India DPDP Act 2023 references where relevant.
 
 🌐 **Browse and download:** https://kushalpuriri7.github.io/security-policy-templates/
